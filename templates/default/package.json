@@ -52,7 +52,7 @@
         "chai-http": "*"
     },
     "devDependencies": {
-        "@capacitor/cli": "7.4.4",
+        "@capacitor/cli": "7.6.11",
         "@emotion/react": "^11.14.0",
         "@emotion/styled": "^11.14.1",
         "@mui/types": "^7.4.5",
